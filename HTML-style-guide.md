@@ -1,4 +1,7 @@
+* Avoid using inline styles. A common exception is `<p style="text-align: center;">`.
+* Include `width`, `height` and `alt` attributes for all images. `alt` may be empty.
 * Don't use self-closing tags like `<br />`. Just write `<br>`.
+* Never use an empty `<p>` tag to create whitespace.
 
 ## Allowed tags
 
@@ -16,11 +19,7 @@
 <tr><td>em</td><td>to <em>em</em>phasize</td></tr>
 </table>
 
-* Avoid using inline styles. A common exception is `<p style="text-align: center;">`.
-* Include `width`, `height` and `alt` attributes for images. `alt` may be empty.
-* Never use an empty `<p>` tag to create whitespace.
-
-The blog post title uses `h2`.
+The blog post title uses `h2`, which is why headers start at `h3`.
 
 ## Forbidden tags
 
