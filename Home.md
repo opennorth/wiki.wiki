@@ -1,1 +1,2 @@
-Welcome to the opennorth.ca wiki!
+* [HTML style guide]
+* [Deployment]
