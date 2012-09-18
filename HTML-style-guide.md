@@ -3,7 +3,7 @@
 <table>
 <tr><td>h3</td><td>for a first-level header</td></tr>
 <tr><td>h4</td><td>for a second-level header</td></tr>
-<tr><td>p</td><td>for paragraphs</td></tr>
+<tr><td>p</td><td>for <strong>p</strong>aragraphs</td></tr>
 <tr><td>blockquote</td><td>for quotations</td></tr>
 <tr><td>ul</td><td>for <strong>u</strong>nordered <strong>l</strong>ists</td></tr>
 <tr><td>ol</td><td>for <strong>o</strong>rdered <strong>l</strong>ists</td></tr>
