@@ -22,15 +22,13 @@ The blog post title uses `h2`.
 
 ## Forbidden tags
 
-<table>
-<tr><td>b</td><td></td></tr>
-<tr><td>i</td><td></td></tr>
-<tr><td>br</td><td>Unless you are writing an address, e.g.:
-```
-<p>
-  Organization<br>
-  123 Main St<br>
-  Anytown
-</p>
-```
-</td></tr>
+* `b`
+* `i`
+* `br`, unless you are writing an address, e.g.:
+    ```
+    <p>
+      Organization<br>
+      123 Main St<br>
+      Anytown
+    </p>
+    ```
