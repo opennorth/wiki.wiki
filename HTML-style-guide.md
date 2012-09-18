@@ -1,4 +1,4 @@
-# Allowed tags
+## Allowed tags
 
 <table>
 <tr><td>h3</td><td>for a first-level header</td></tr>
@@ -20,7 +20,7 @@
 
 The blog post title uses `h2`.
 
-# Forbidden tags
+## Forbidden tags
 
 <table>
 <tr><td>b</td><td></td></tr>
