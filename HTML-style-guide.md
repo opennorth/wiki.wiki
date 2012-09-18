@@ -1,3 +1,5 @@
+* Don't use self-closing tags like `<br />`. Just write `<br>`.
+
 ## Allowed tags
 
 <table>
