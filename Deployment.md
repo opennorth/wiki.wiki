@@ -24,6 +24,8 @@ source $HOME/.rvm/scripts/rvm
 bundle
 bundle exec rake deploy[opennorth.ca,/srv/www/opennorth.ca/public]
 bundle exec rake deploy[nordouvert.ca,/srv/www/nordouvert.ca/public]
+bundle exec rake deploy[blog.opennorth.ca,/srv/www/blog.opennorth.ca/public]
+bundle exec rake deploy[blogue.nordouvert.ca,/srv/www/blogue.nordouvert.ca/public]
 rm -Rf $TMP_GIT_CLONE
 ```
 
