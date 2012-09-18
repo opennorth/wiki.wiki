@@ -1,2 +1,2 @@
-* [HTML style guide]
-* [Deployment]
+* [[HTML style guide]]
+* [[Deployment]]
