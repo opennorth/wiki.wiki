@@ -22,8 +22,8 @@ The blog post title uses `h2`.
 
 ## Forbidden tags
 
-* `b` - use `strong` instead
-* `i` - use `em` instead
+* `b`, use `strong` instead
+* `i`, use `em` instead
 * `br`, unless you are writing an address, e.g.:
     ```
     <p>
