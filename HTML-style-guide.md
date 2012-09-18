@@ -14,7 +14,7 @@
 <tr><td>em</td><td>to <em>em</em>phasize</td></tr>
 </table>
 
-* Avoid using inline styles.
+* Avoid using inline styles. A common exception is `<p style="text-align: center;">`.
 * Include `width`, `height` and `alt` attributes for images. `alt` may be empty.
 * Never use an empty `<p>` tag to create whitespace.
 
