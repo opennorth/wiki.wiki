@@ -9,4 +9,4 @@
 
 ### How-Tos
 
-* [[How To: Set up your GitHub accountNew Page Edit Page Page History]]
+* [[How To: Set up your GitHub account]]
