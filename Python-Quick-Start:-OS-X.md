@@ -8,7 +8,7 @@ Ensure Homebrew issues no warnings and is ready to go:
 
     brew doctor
 
-Use Homebrew's Python:
+Use Homebrew's Python, because using the Python that ships with OS X sometimes causes issues:
 
     brew install python
 
