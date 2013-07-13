@@ -36,7 +36,14 @@ If you are using `/bin/zsh`, run:
     echo "source /usr/local/bin/virtualenvwrapper.sh" >> $HOME/.zshrc
     source $HOME/.zshrc
 
-You can now create a virtual environment:
+You can now create and load a virtual environment:
 
     mkvirtualenv name_of_your_project
 
+Within a virtual environment, you can install libraries using `pip`, and they will only be visible within that virtual environment:
+
+    pip install lxml
+
+If you close your terminal or window and want to resume working within a virtual environment, run:
+
+    workon name_of_your_project
