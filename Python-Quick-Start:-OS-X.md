@@ -1,31 +1,42 @@
-[Uninstall MacPorts](http://guide.macports.org/chunked/installing.macports.uninstalling.html) and [uninstall Fink](http://www.finkproject.org/faq/usage-fink.php#removing) if you are using either. Then, [install Homebrew](http://mxcl.github.io/homebrew/#selectable) if you haven't already.
+Homebrew is the preferred package manager for OS X. [Uninstall MacPorts](http://guide.macports.org/chunked/installing.macports.uninstalling.html) and [uninstall Fink](http://www.finkproject.org/faq/usage-fink.php#removing) if you are using either, as they may conflict or cause issues with Homebrew. Then, [install Homebrew](http://mxcl.github.io/homebrew/#selectable) if you haven't already.
 
-Ensure Homebrew is up-to-date and ready to brew:
+Ensure Homebrew is up-to-date:
 
     brew update
+
+Ensure Homebrew issues no warnings and is ready to go:
+
     brew doctor
 
 Use Homebrew's Python:
 
     brew install python
 
-Install virtualenv and virtualenvwrapper:
+Install virtualenv and virtualenvwrapper, which are used to isolate Python project dependencies. `pip` is Python's package manager, used to install libraries, and was installed when Python was installed.
 
     sudo pip install virtualenv virtualenvwrapper
+
+Make a directory to store your project-specific dependencies ("virtual environments"):
+
     mkdir $HOME/.virtualenvs
 
-Find out what shell you are using:
+Find out what UNIX shell you are using:
 
     echo $SHELL
 
-If you are using bash, run:
+If you are using `/bin/bash`, run the following to have virtualenvwrapper load when you start your shell:
 
     echo "export WORKON_HOME=\$HOME/.virtualenvs" >> $HOME/.bashrc
     echo "source /usr/local/bin/virtualenvwrapper.sh" >> $HOME/.bashrc
     source $HOME/.bashrc
 
-If you are using zsh, run:
+If you are using `/bin/zsh`, run:
 
     echo "export WORKON_HOME=\$HOME/.virtualenvs" >> $HOME/.zshrc
     echo "source /usr/local/bin/virtualenvwrapper.sh" >> $HOME/.zshrc
     source $HOME/.zshrc
+
+You can now create a virtual environment:
+
+    mkvirtualenv name_of_your_project
+
