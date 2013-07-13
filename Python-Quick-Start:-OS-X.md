@@ -4,7 +4,7 @@ Ensure Homebrew is up-to-date:
 
     brew update
 
-Ensure Homebrew issues no warnings and is ready to go:
+Ensure Homebrew issues no warnings and is ready to go. If you see a lot of warnings, you can usually proceed without correcting all of them:
 
     brew doctor
 
