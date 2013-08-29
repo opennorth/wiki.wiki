@@ -1,6 +1,6 @@
 * [[HTML style guide]]
 * [[Deployment]]
 
-## How-To's
+## How-Tos
 
 * [[Python Quick Start: OS X]]
