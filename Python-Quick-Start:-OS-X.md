@@ -32,7 +32,11 @@ Use Homebrew's Python, because using the Python that ships with OS X sometimes c
 
     brew install python
 
-Install virtualenv and virtualenvwrapper, which are used to isolate Python project dependencies. `pip` is Python's package manager, used to install libraries, and was installed when Python was installed.
+`pip` is Python's package manager, used to install libraries, and was installed when Python was installed. If it was not installed, run:
+
+    easy_install pip
+
+Install virtualenv and virtualenvwrapper, which are used to isolate Python project dependencies.
 
     sudo pip install virtualenv virtualenvwrapper
 
