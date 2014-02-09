@@ -101,6 +101,9 @@ Install PostGIS 1.5:
 Create a PostGIS template database:
 
     createdb -h localhost -E UTF-8 template_postgis
+
+To spatially-enable the database, you must load PostGIS definitions files. You can use `locate` (Linux) or `mdfind` (OS X) to find these files.
+
     psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/postgis.sql
     psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/spatial_ref_sys.sql
 
@@ -118,6 +121,10 @@ Paste all the following commands as a single block:
     GRANT ALL ON spatial_ref_sys TO PUBLIC;
     VACUUM FREEZE;
     EOS
+
+You can now create databases with:
+
+    createdb -h localhost databas_ename -T template_postgis
 
 ## Troubleshooting
 
