@@ -38,7 +38,7 @@ Use Homebrew's Python, because using the Python that ships with OS X sometimes c
 
 Install virtualenv and virtualenvwrapper, which are used to isolate Python project dependencies.
 
-    sudo pip install virtualenv virtualenvwrapper
+    pip install virtualenv virtualenvwrapper
 
 Make a directory to store your project-specific dependencies ("virtual environments"):
 
