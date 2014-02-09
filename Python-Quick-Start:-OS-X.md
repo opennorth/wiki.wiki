@@ -68,24 +68,31 @@ If you close your terminal or window and want to resume working within a virtual
 
     workon name_of_your_project
 
-## PostGIS
+## GDAL and PostGIS
 
     brew install gdal-grass
 
 When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
 
-GeoDjango is not compatible with PostGIS 2.0, so you must use PostGIS 1.5. PostGIS 1.5 is not compatible with PostgreSQL 9.2, so you must use PostgreSQL 9.0. If you already have PostGIS 2.0, run:
+GeoDjango is not compatible with PostGIS 2.0, so you must use PostGIS 1.5. PostGIS 1.5 is not compatible with PostgreSQL 9.2, so you must use PostgreSQL 9.0. Access older versions with:
+
+    brew tap homebrew/versions
+
+Install PostgreSQL 9.0:
+
+    brew install postgresql9
+
+Follow the PostgreSQL post-installation instructions:
+
+    brew info postgresql9
+
+If you already have PostGIS 2.0, run:
 
     brew unlink postgis
 
 Install PostGIS 1.5:
 
-    brew tap homebrew/versions
     brew install postgis15
-
-Follow the PostgreSQL post-installation instructions:
-
-    brew info postgresql9
 
 Create a PostGIS template database:
 
@@ -107,3 +114,21 @@ Paste all the following commands as a single block:
     GRANT ALL ON spatial_ref_sys TO PUBLIC;
     VACUUM FREEZE;
     EOS
+
+## Troubleshooting
+
+If you encounter the error `Error: pg_config executable not found.`, the quick solution is to create a symlink to `pg_config`.
+
+Once you have Django installed, you should be able to run:
+
+    python -c "from django.contrib.gis.gdal import libgdal"
+
+If you encounter an error containing:
+
+    Library not loaded: /usr/local/lib/libsqlite3.0.8.6.dylib
+
+Or:
+
+    Library not loaded: /usr/local/lib/libproj.0.6.6.dylib
+
+Check the `Referenced from:` line and `brew rm` and `brew install` the mentioned package, e.g. `gdal-grass` for `libgdal.dylib`, `libspatialite` for `libspatialite.dylib`, `libgeotiff` for `libgeotiff.2.dylib`, etc.
