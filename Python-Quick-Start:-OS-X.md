@@ -60,9 +60,9 @@ If you are using `/bin/zsh`, run:
     echo "source /usr/local/bin/virtualenvwrapper.sh" >> $HOME/.zshrc
     source $HOME/.zshrc
 
-You can now create and load a virtual environment. The `--system-site-packages` switch gives the new virtual environment access to any global Python packages:
+You can now create and load a virtual environment:
 
-    mkvirtualenv --system-site-packages name_of_your_project
+    mkvirtualenv name_of_your_project
 
 Within a virtual environment, you can install libraries using `pip`, and they will only be visible within that virtual environment:
 
