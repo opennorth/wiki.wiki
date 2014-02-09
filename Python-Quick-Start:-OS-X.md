@@ -1,3 +1,5 @@
+## Homebrew
+
 Homebrew is the preferred package manager for OS X. [Uninstall MacPorts](http://guide.macports.org/chunked/installing.macports.uninstalling.html) and [uninstall Fink](http://www.finkproject.org/faq/usage-fink.php#removing) if you are using either, as they may conflict or cause issues with Homebrew. Then, [install Homebrew](http://mxcl.github.io/homebrew/#selectable) if you haven't already.
 
 Ensure Homebrew is up-to-date:
@@ -7,6 +9,24 @@ Ensure Homebrew is up-to-date:
 Ensure Homebrew issues no warnings and is ready to go. If you see a lot of warnings, you can usually proceed without correcting all of them:
 
     brew doctor
+
+## Git
+
+Install Git:
+
+    brew install git
+
+## MongoDB
+
+Install MongoDB and follow the post-installation instructions:
+
+    brew install mongodb
+
+You can refer to the instructions at any time with:
+
+    brew info mongodb
+
+## Python and virtualenv
 
 Use Homebrew's Python, because using the Python that ships with OS X sometimes causes issues:
 
@@ -47,3 +67,43 @@ Within a virtual environment, you can install libraries using `pip`, and they wi
 If you close your terminal or window and want to resume working within a virtual environment, run:
 
     workon name_of_your_project
+
+## PostGIS
+
+    brew install gdal-grass
+
+When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
+
+GeoDjango is not compatible with PostGIS 2.0, so you must use PostGIS 1.5. PostGIS 1.5 is not compatible with PostgreSQL 9.2, so you must use PostgreSQL 9.0. If you already have PostGIS 2.0, run:
+
+    brew unlink postgis
+
+Install PostGIS 1.5:
+
+    brew tap homebrew/versions
+    brew install postgis15
+
+Follow the PostgreSQL post-installation instructions:
+
+    brew info postgresql9
+
+Create a PostGIS template database:
+
+    createdb -h localhost -E UTF-8 template_postgis
+    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/postgis.sql
+    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/spatial_ref_sys.sql
+
+If either of the `psql` commands fail with `could not access file "$libdir/postgis-1.5": No such file or directory`:
+
+    brew rm postgis15
+    brew install postgis15
+
+Paste all the following commands as a single block:
+
+    cat <<EOS | psql -h localhost -d template_postgis
+    UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template_postgis';
+    GRANT ALL ON geometry_columns TO PUBLIC;
+    GRANT ALL ON geography_columns TO PUBLIC;
+    GRANT ALL ON spatial_ref_sys TO PUBLIC;
+    VACUUM FREEZE;
+    EOS
