@@ -1,6 +1,6 @@
 ## Homebrew
 
-Homebrew is the preferred package manager for OS X. [Uninstall MacPorts](http://guide.macports.org/chunked/installing.macports.uninstalling.html) and [uninstall Fink](http://www.finkproject.org/faq/usage-fink.php#removing) if you are using either, as they may conflict or cause issues with Homebrew. Then, [install Homebrew](http://mxcl.github.io/homebrew/#selectable) if you haven't already.
+Homebrew is the preferred package manager for OS X. [Uninstall MacPorts](http://guide.macports.org/chunked/installing.macports.uninstalling.html) and [uninstall Fink](http://www.finkproject.org/faq/usage-fink.php#removing) if you are using either, as they may conflict or cause issues with Homebrew. Then, [install Homebrew](http://brew.sh/) if you haven't already.
 
 Ensure Homebrew is up-to-date:
 
