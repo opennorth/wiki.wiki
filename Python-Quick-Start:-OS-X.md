@@ -128,7 +128,7 @@ Paste all the following commands as a single block:
 
 You can now create databases with:
 
-    createdb -h localhost databas_ename -T template_postgis
+    createdb -h localhost database_name -T template_postgis
 
 ## Troubleshooting
 
