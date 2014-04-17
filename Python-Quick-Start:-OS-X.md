@@ -90,13 +90,8 @@ Create a PostGIS template database:
 
 To spatially-enable the database, you must load PostGIS definitions files. You can use `locate` (Linux) or `mdfind` (OS X) to find these files.
 
-    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/postgis.sql
-    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis15/1.5.8/share/postgis/spatial_ref_sys.sql
-
-If either of the `psql` commands fail with `could not access file "$libdir/postgis-1.5": No such file or directory`:
-
-    brew rm postgis15
-    brew install postgis15
+    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/postgis.sql
+    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/spatial_ref_sys.sql
 
 Paste all the following commands as a single block:
 
