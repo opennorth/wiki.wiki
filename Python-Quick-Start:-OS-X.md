@@ -78,29 +78,11 @@ If you close your terminal or window and want to resume working within a virtual
 
 ## GDAL and PostGIS
 
-    brew install gdal-grass
+    brew install gdal-grass postgresql postgis
 
-When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
+When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/). Follow the PostgreSQL post-installation instructions.
 
-GeoDjango is not compatible with PostGIS 2.0, so you must use PostGIS 1.5. PostGIS 1.5 is not compatible with PostgreSQL 9.2, so you must use PostgreSQL 9.0. Access older versions with:
-
-    brew tap homebrew/versions
-
-Install PostgreSQL 9.0:
-
-    brew install postgresql9
-
-Follow the PostgreSQL post-installation instructions:
-
-    brew info postgresql9
-
-If you already have PostGIS 2.0, run:
-
-    brew unlink postgis
-
-Install PostGIS 1.5:
-
-    brew install postgis15
+    brew info postgresql
 
 Create a PostGIS template database:
 
