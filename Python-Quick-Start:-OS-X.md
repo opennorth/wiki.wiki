@@ -1,6 +1,6 @@
 ## Xcode
 
-If you haven't already installed Xcode, you can download it from the App Store. From within Xcode, install the Command Line Tools.
+Install Xcode from the App Store.
 
 ## Homebrew
 
