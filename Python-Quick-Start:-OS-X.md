@@ -86,28 +86,13 @@ Follow the PostgreSQL post-installation instructions:
 
     brew info postgresql
 
-Create a PostGIS template database:
+Create a PostgreSQL database:
 
-    createdb -h localhost -E UTF-8 template_postgis
+    createdb database_name
 
-To spatially-enable the database, you must load PostGIS definitions files. You can use `mdfind` (OS X) or `locate` (Linux) to find these files.
+Enable the PostGIS extension:
 
-    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/postgis.sql
-    psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/spatial_ref_sys.sql
-
-Paste all the following commands as a single block:
-
-    cat <<EOS | psql -h localhost -d template_postgis
-    UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template_postgis';
-    GRANT ALL ON geometry_columns TO PUBLIC;
-    GRANT ALL ON geography_columns TO PUBLIC;
-    GRANT ALL ON spatial_ref_sys TO PUBLIC;
-    VACUUM FREEZE;
-    EOS
-
-You can now create databases with:
-
-    createdb -h localhost database_name -T template_postgis
+    psql database_name -c "CREATE EXTENSION postgis;"
 
 ## Troubleshooting
 
