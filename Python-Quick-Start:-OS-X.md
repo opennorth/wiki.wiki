@@ -1,6 +1,6 @@
 ## Xcode
 
-Install Xcode from the App Store.
+[Install Xcode from the App Store.](https://itunes.apple.com/us/app/xcode/id497799835)
 
 ## Homebrew
 
