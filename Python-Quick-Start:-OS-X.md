@@ -90,7 +90,7 @@ Create a PostGIS template database:
 
     createdb -h localhost -E UTF-8 template_postgis
 
-To spatially-enable the database, you must load PostGIS definitions files. You can use `locate` (Linux) or `mdfind` (OS X) to find these files.
+To spatially-enable the database, you must load PostGIS definitions files. You can use `mdfind` (OS X) or `locate` (Linux) to find these files.
 
     psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/postgis.sql
     psql -h localhost -d template_postgis -f /usr/local/Cellar/postgis/2.1.1/share/postgis/spatial_ref_sys.sql
