@@ -80,7 +80,9 @@ If you close your terminal or window and want to resume working within a virtual
 
     brew install gdal-grass postgresql postgis
 
-When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/). Follow the PostgreSQL post-installation instructions:
+When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
+
+Follow the PostgreSQL post-installation instructions:
 
     brew info postgresql
 
