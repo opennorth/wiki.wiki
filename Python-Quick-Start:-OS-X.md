@@ -78,9 +78,9 @@ If you close your terminal or window and want to resume working within a virtual
 
 ## GDAL and PostGIS
 
-    brew install gdal-grass postgresql postgis
+    brew install gdal postgresql postgis
 
-When installing `gdal-grass`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
+When installing `gdal`, you may see a warning to install [XQuartz](http://xquartz.macosforge.org/).
 
 Follow the PostgreSQL post-installation instructions:
 
@@ -125,4 +125,4 @@ Or:
 
     Library not loaded: /usr/local/lib/libproj.0.6.6.dylib
 
-Check the `Referenced from:` line and `brew rm` and `brew install` the mentioned package, e.g. `gdal-grass` for `libgdal.dylib`, `libspatialite` for `libspatialite.dylib`, `libgeotiff` for `libgeotiff.2.dylib`, etc.
+Check the `Referenced from:` line and `brew rm` and `brew install` the mentioned package, e.g. `gdal` for `libgdal.dylib`, `libspatialite` for `libspatialite.dylib`, `libgeotiff` for `libgeotiff.2.dylib`, etc.
