@@ -1,4 +1,4 @@
-To deploy the site through a Git post-receive hook ([as documented by Jekyll](https://github.com/mojombo/jekyll/wiki/Deployment)), first install the prerequisites for RVM on the server:
+To deploy the site through a Git post-receive hook ([as documented by Jekyll](http://jekyllrb.com/docs/deployment-methods/#automated-methods)), first install the prerequisites for RVM on the server:
 
     sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion pkg-config
 
