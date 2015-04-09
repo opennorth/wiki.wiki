@@ -50,7 +50,7 @@ Online communities across Canada are working at the national, provincial and loc
 
 ## Open Source
 
-Open North is a proud sponsor of [OpenParliament.ca](http://openparliament.ca/), a non-governmental website that makes it easier for citizens to access and track information from the Parliament of Canada. Open North welcomes contributions to [its projects](/work/) through its [GitHub repositories](https://github.com/opennorth) or user groups:
+Open North is a proud sponsor of [OpenParliament.ca](http://openparliament.ca/), a non-governmental website that makes it easier for citizens to access and track information from the Parliament of Canada. Open North welcomes contributions to [its projects](/work/) through [GitHub](https://github.com/opennorth) or user groups:
 
 * [Open511 Google Group](https://groups.google.com/forum/?fromgroups#!forum/open511)
 * [Represent Google Group](https://groups.google.com/forum/?fromgroups#!forum/represent-canada)
