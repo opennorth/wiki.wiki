@@ -1,5 +1,4 @@
 * [[HTML style guide]]
-* [[Deployment]]
 * [[Canadian Open Data Community]]
 
 ## How-Tos
