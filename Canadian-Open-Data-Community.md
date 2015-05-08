@@ -3,7 +3,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
 * [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
-* [Open Edmonton](http://www.openedmonton.ca/): [@OpenEdmonton](https://twitter.com/OpenEdmonton)
+* [Open Edmonton](http://www.openedmonton.ca/): [@OpenEdmonton](https://twitter.com/OpenEdmonton), openedmonton@gmail.com
 * [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK), [mailing list](https://groups.google.com/forum/#!forum/open-data-sk)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
 * [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
