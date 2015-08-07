@@ -4,7 +4,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * [Open Edmonton](http://www.openedmonton.ca/): [@OpenEdmonton](https://twitter.com/OpenEdmonton), openedmonton@gmail.com
-* [Open Calgary](http://opencalgary.org/) [@OpenCalgary](https://twitter.com/OpenCalgary)
+* [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 * [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK), [mailing list](https://groups.google.com/forum/#!forum/open-data-sk)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
 * [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
