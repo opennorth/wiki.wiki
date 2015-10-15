@@ -1,5 +1,5 @@
 * [[HTML style guide]]
-* [[Canadian Open Data Community]]
+* [[Canadian open data community]]
 
 ## How-Tos
 
