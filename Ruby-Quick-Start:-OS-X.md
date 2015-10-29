@@ -8,3 +8,5 @@ echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bashrc
 rbenv install 2.2.0
 rbenv global 2.2.0
 ```
+
+Install Ruby with `rbenv` as above, not with Homebrew.
