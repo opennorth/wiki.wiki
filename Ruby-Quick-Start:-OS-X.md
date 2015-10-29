@@ -1,4 +1,6 @@
-Install Xcode, Homebrew, and git as in the [[Python Quick Start: OS X]] guide. Then install Ruby:
+Install Xcode, Homebrew, and git as in the [[Python Quick Start: OS X]] guide.
+
+Then, install Ruby:
 
 ```
 brew install rbenv ruby-build
