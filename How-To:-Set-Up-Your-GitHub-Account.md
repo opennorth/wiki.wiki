@@ -3,5 +3,22 @@
 3. [Create a free GitHub account](https://github.com/signup/free).
 4. [Add an SSH key to your GitHub account](https://github.com/settings/ssh). Paste your public key into the "Key" section.
 5. Send your GitHub username to James McKinney so that he can add you to the [Open North organization on GitHub](https://github.com/opennorth).
+6. Create a `.gitignore_global` file in your home directory with the contents:
+
+```
+.DS_Store
+.sass_cache
+/coverage
+*.pyc
+```
+
+You can create the file by running:
+
+```
+echo ".DS_Store
+.sass_cache
+/coverage
+*.pyc" > ~/.gitignore_global
+```
 
 You can now `git clone` any of Open North's repositories.
