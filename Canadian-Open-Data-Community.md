@@ -1,7 +1,7 @@
 Online communities across Canada are working at the national, provincial and local levels to promote open data and open government. Find a local group near you:
 
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
-* [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc)
+* [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc), [Meetup](http://www.meetup.com/OpenDataBC-Vancouver/)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * [Open Edmonton](http://www.openedmonton.ca/): [@OpenEdmonton](https://twitter.com/OpenEdmonton), openedmonton@gmail.com
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
@@ -12,7 +12,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
 * [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)
 * [CivicTechTO](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictech.ca/slack/)
-* DataTO: [mailing list](http://groups.google.com/group/datato)
+* DataTO: [mailing list](http://groups.google.com/group/datato), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott)
 * [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert)
 * [Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)
