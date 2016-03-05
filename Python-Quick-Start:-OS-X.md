@@ -34,7 +34,8 @@ You can refer to the instructions at any time with:
 
 Use Homebrew's Python, because using the Python that ships with OS X sometimes causes issues:
 
-    brew install python
+    brew install python3
+    # `brew install python` for python 2.x
 
 `pip` is Python's package manager, used to install libraries, and was installed when Python was installed. If it was not installed, run:
 
