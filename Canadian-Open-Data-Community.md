@@ -2,6 +2,7 @@ Online communities across Canada are working at the national, provincial and loc
 
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
 * [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc), [Meetup](http://www.meetup.com/OpenDataBC-Vancouver/)
+* [Code for Canada Vancouver](http://www.meetup.com/Code-for-Canada-Vancouver/)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * [Open Edmonton](http://www.openedmonton.ca/): [@OpenEdmonton](https://twitter.com/OpenEdmonton), openedmonton@gmail.com
 * [BetaCity YEG](http://betacity.ca/)
