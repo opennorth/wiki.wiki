@@ -9,7 +9,6 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 * [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK), [mailing list](https://groups.google.com/forum/#!forum/open-data-sk)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
-* [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
 * [CivicTechTO](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictechto-slack-invite.herokuapp.com/), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
 * [Data for Good Toronto](http://www.meetup.com/DataforGood/)
@@ -24,6 +23,7 @@ Online communities across Canada are working at the national, provincial and loc
 Inactive groups
 
 * [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
+* [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
 * [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)
 * [Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)
 
