@@ -6,6 +6,7 @@ Online communities across Canada are working at the national, provincial and loc
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * [BetaCity YEG](http://betacity.ca/)
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
+* [Data for Good YYC](http://www.meetup.com/Data-for-Good-Calgary/): [@DataForGoodYYC](https://twitter.com/DataForGoodYYC)
 * [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK), [mailing list](https://groups.google.com/forum/#!forum/open-data-sk)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
