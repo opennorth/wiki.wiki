@@ -16,7 +16,6 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott)
 * [Data for Good Ottawa](http://www.meetup.com/DataforGood-Ottawa/)
 * [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert)
-* [Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
 * [Open North](http://www.opennorth.ca/): [@opennorth](https://twitter.com/opennorth)
 
@@ -25,6 +24,10 @@ Inactive groups
 * [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
 * [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
 * [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)
+
+Historical groups
+
+* [Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)
 * [Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)
 
 ## Guides
