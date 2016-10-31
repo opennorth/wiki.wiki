@@ -7,8 +7,8 @@ Online communities across Canada are working at the national, provincial and loc
 * [BetaCity YEG](http://betacity.ca/)
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 * [Data for Good YYC](http://www.meetup.com/Data-for-Good-Calgary/): [@DataForGoodYYC](https://twitter.com/DataForGoodYYC)
-* [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK), [mailing list](https://groups.google.com/forum/#!forum/open-data-sk)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
+* [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
 * [CivicTechTO](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictechto-slack-invite.herokuapp.com/), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
 * [Data for Good Toronto](http://www.meetup.com/DataforGood/)
@@ -22,7 +22,7 @@ Online communities across Canada are working at the national, provincial and loc
 Inactive groups (no activity in last year)
 
 * [Open Edmonton](http://www.openedmonton.ca/)
-* [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
+* [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK)
 * [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
 * [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)
 * [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert)
