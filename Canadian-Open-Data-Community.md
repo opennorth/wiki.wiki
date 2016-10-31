@@ -19,7 +19,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
 * [Open North](http://www.opennorth.ca/): [@opennorth](https://twitter.com/opennorth)
 
-Inactive groups
+Inactive groups (no activity in last year)
 
 * [Open Edmonton](http://www.openedmonton.ca/)
 * [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
