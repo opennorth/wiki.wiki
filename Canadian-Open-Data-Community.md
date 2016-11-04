@@ -17,6 +17,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott)
 * [Ottawa Civic Tech](http://yowcivictech.ca/)
 * [Data for Good Ottawa](http://www.meetup.com/DataforGood-Ottawa/)
+* [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
 * [Open North](http://www.opennorth.ca/): [@opennorth](https://twitter.com/opennorth)
 
