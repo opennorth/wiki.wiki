@@ -15,7 +15,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [Data for Good Toronto](http://www.meetup.com/DataforGood/)
 * DataTO: [mailing list](http://groups.google.com/group/datato)
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott)
-* [Ottawa Civic Tech](http://yowcivictech.ca/)
+* [Ottawa Civic Tech](http://yowcivictech.ca/): [Meetup](https://www.meetup.com/YOW_CT/)
 * [Data for Good Ottawa](http://www.meetup.com/DataforGood-Ottawa/)
 * [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
