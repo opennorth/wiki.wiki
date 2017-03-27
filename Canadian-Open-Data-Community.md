@@ -8,6 +8,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 * [Data for Good YYC](http://www.meetup.com/Data-for-Good-Calgary/): [@DataForGoodYYC](https://twitter.com/DataForGoodYYC)
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
+* [Civic Tech London](http://civictechlondon.ca/)
 * [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
 * [Open Data Institute Toronto](http://toronto.theodi.org/) [@oditoronto](https://twitter.com/oditoronto), [oditoronto.org](http://oditoronto.org/)
