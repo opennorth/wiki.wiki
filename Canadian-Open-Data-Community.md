@@ -8,7 +8,7 @@ Online communities across Canada are working at the national, provincial and loc
 * [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
 * [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
-* [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto), [oditoronto.org](http://oditoronto.org/)
+* [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto)
 * DataTO: [mailing list](http://groups.google.com/group/datato)
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott)
 * [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
