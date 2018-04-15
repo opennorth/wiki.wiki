@@ -1,55 +1,86 @@
-Online communities across Canada are working at the national, provincial and local levels to promote open data and open government. Find a local group near you:
+Online communities across Canada are working at the national, provincial and local levels to promote open data and open government. Find a local group near you.
+
+# Canada
 
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
-* Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
-* [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
-* [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK)
-* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
-* [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
-* [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
-* [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto)
-* DataTO: [mailing list](http://groups.google.com/group/datato)
-* [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
 * [Open North](http://www.opennorth.ca/): [@opennorth](https://twitter.com/opennorth)
-* [Open Data Atlantic](https://www.opendata-atlantic.com): [@open_atlantic](https://twitter.com/open_atlantic)
 
-### Meetups and hacknights
+## British Columbia
 
 * [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc), [Meetup](http://www.meetup.com/OpenDataBC-Vancouver/)
+
+### Vancouver
+
 * [Code for Canada Vancouver](http://www.meetup.com/Code-for-Canada-Vancouver/)
-* Open Toronto: [Meetup](https://www.meetup.com/opentoronto/), [Book Club](http://opendatabook.club)
-* [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott), [Meetup](https://www.meetup.com/Open-Data-Ottawa/), [Book Club](http://opendatabook.club)
-* [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
-* PEI Open Data: [@opendatapei](https://twitter.com/opendatapei), [Book Club](http://peidevs.github.io/OpenDataBookClub/)
-* [BetaCity YEG](http://betacity.ca/)
-* [Civic Tech London](http://civictechlondon.ca/)
-* [Civic Tech Toronto](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictechto-slack-invite.herokuapp.com/), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
-* [Ottawa Civic Tech](http://yowcivictech.ca/): [Meetup](https://www.meetup.com/YOW_CT/)
+* Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
+
+## Alberta
+
+### Calgary
+
 * [Data for Good Calgary](http://www.meetup.com/Data-for-Good-Calgary/): [@DataForGoodYYC](https://twitter.com/DataForGoodYYC)
-* [Data for Good Toronto](http://www.meetup.com/DataforGood/)
+* [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
+
+### Edmonton
+
+* [BetaCity YEG](http://betacity.ca/)
+* [Open Edmonton](http://www.openedmonton.ca/) (inactive)
+
+## Saskatchewan
+
+* [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK)
+
+## Ontario
+
+* [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
+* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
+* [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton) (inactive)
+* [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
+
+### London
+
+* [Civic Tech London](http://civictechlondon.ca/)
+* [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon) (inactive)
+
+### Ottawa
+
 * [Data for Good Ottawa](http://www.meetup.com/DataforGood-Ottawa/)
+* [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
+* [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott), [Meetup](https://www.meetup.com/Open-Data-Ottawa/), [Book Club](http://opendatabook.club)
+* [Ottawa Civic Tech](http://yowcivictech.ca/): [Meetup](https://www.meetup.com/YOW_CT/)
+
+### Toronto
+
+* [Civic Tech Toronto](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictechto-slack-invite.herokuapp.com/), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
+* [Data for Good Toronto](http://www.meetup.com/DataforGood/)
+* DataTO: [mailing list](http://groups.google.com/group/datato)
+* [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto)
+* Open Toronto: [Meetup](https://www.meetup.com/opentoronto/), [Book Club](http://opendatabook.club)
+
+## Quebec
+
+* [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert) (inactive)
+* ~~[Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)~~ (historical)
+
+### Montreal
+
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
+* [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
+* ~~[Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)~~ (historical)
 
-### Inactive groups (no activity in last year)
+## Maritimes
 
-* [Open Edmonton](http://www.openedmonton.ca/)
-* [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)
-* [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)
-* [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert)
+* [Open Data Atlantic](https://www.opendata-atlantic.com): [@open_atlantic](https://twitter.com/open_atlantic)
+* PEI Open Data: [@opendatapei](https://twitter.com/opendatapei), [Book Club](http://peidevs.github.io/OpenDataBookClub/)
 
-### Historical groups
+# Guides
 
-* [Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)
-* [Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)
-
-## Guides
-
-### Lobby for open data
+## Lobby for open data
 
 * Code for America provides an [open data playbook](http://codeforamerica.org/governments/capabilities/open-data/) to help your local government get open. See also its [10 ways to collaborate with government](http://www.codeforamerica.org/2013/08/29/10-ways-to-collaborate-w-gov/).
 * The Sunlight Foundation has a [blog series](http://sunlightfoundation.com/blog/tag/whyopendata/) on [Reasons (Not) to Release Data](http://sunlightfoundation.com/blog/2013/09/05/reasons-not-to-release-data/), in which it collects and refutes the most common reasons _not_ to release data.
 
-### Adopt open data
+## Adopt open data
 
 * The Sunlight Foundation's [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/) answer the question “What can or should an open data policy do?” with 32 provisions. See also its [Procurement Open Data Guidelines](http://sunlightfoundation.com/procurement/opendataguidelines) to make the procurement process more transparent and its [Open Meetings Recommendations](http://sunlightfoundation.com/blog/2014/07/23/open-meetings-need-open-data/).
 * The Open Government Partnership's [OpenGovGuide](http://www.opengovguide.com/) highlights “practical, measurable, specific and actionable steps” that governments can take to be more transparent, participative and accountable.
@@ -57,24 +88,24 @@ Online communities across Canada are working at the national, provincial and loc
 * Socrata's [Open Data Field Guide](http://www.socrata.com/open-data-field-guide/) is “a comprehensive guide to ensuring your open data program serves you and your citizens.” See also the City of Philadelphia's [Open Data Guidebook](https://docs.google.com/document/d/1Kd4AOoRG8q18PVZ0JMusgKWJmgjrWvv3iTdKUjLEdT4/edit).
 * The Open Knowledge Foundation's [Open Data Commons](http://opendatacommons.org/) is a set of legal tools to help you provide and use open data.
 
-### Use open data
+## Use open data
 
 * [School of Data](http://schoolofdata.org/) offers [online courses](http://schoolofdata.org/handbook/courses/) and hands-on [data expeditions](http://schoolofdata.org/data-expeditions/), maintains an inventory of [online tools and resources](http://schoolofdata.org/online-resources/), and publishes a [handbook](http://schoolofdata.org/handbook/).
 * The Open Knowledge Foundation's [Spending Data Handbook](http://community.openspending.org/research/handbook/) is for anyone who wants to use and understand government budgets and spending data in their work.
 * Code Academy offers courses to help you use the open data available through the [Sunlight Foundation APIs](http://sunlightfoundation.com/blog/2013/11/13/learn-to-use-sunlight-apis-with-codecademy/).
 * The [Data Journalism Handbook](http://datajournalismhandbook.org/) is an online book for anyone interested in data journalism. See also the Open Spending guide for journalists to [follow the money](http://community.openspending.org/research/journo/).
 
-### Deploy civic applications
+## Deploy civic applications
 
 * mySociety has a series of guides on how to make a website for [monitoring government](http://guides.mysociety.org/images/9/95/Twfybook.pdf), [reporting problems](https://www.mysociety.org/2012/03/15/read-our-guide-to-getting-fixmystreet-in-your-city-country-or-region/) or [requesting information](https://www.mysociety.org/2014/07/16/alaveteli-its-easier-than-ever-to-run-your-own-right-to-know-website/) ([more on the latter](http://alaveteli.org/assets/files/Turbo-Transparency-v1.0.pdf)).
 
-### Learn more about open data
+## Learn more about open data
 
 * The Open Knowledge Foundation's [Open Data Handbook](http://opendatahandbook.org/) introduces the legal, social and technical aspects of open data.
 * The [Ten Principles for Opening Up Government Information](http://sunlightfoundation.com/policy/documents/ten-open-data-principles/) succinctly describe important criteria for open data.
 * Ask questions and contribute answers to the [Open Data Stack Exchange](http://opendata.stackexchange.com/).
 
-## Open Source
+# Open Source
 
 Open North sponsors [OpenParliament.ca](http://openparliament.ca/), a non-governmental website that makes it easier for citizens to access and track information from the Parliament of Canada. Open North welcomes contributions to its projects through [GitHub](https://github.com/opennorth) or user groups:
 
