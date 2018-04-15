@@ -1,5 +1,7 @@
 Online communities across Canada are working at the national, provincial and local levels to promote open data and open government. Find a local group near you.
 
+*The following groups were active within a year of April 15, 2018.*
+
 # Canada
 
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
@@ -7,18 +9,21 @@ Online communities across Canada are working at the national, provincial and loc
 
 ## British Columbia
 
-* [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc), [Meetup](http://www.meetup.com/OpenDataBC-Vancouver/)
+* [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc)
+* OpenDataBC Victoria: [Meetup](https://www.meetup.com/OpenDataBC/)
 
 ### Vancouver
 
 * [Code for Canada Vancouver](http://www.meetup.com/Code-for-Canada-Vancouver/)
+* OpenDataBC Vancouver: [Meetup](https://www.meetup.com/OpenDataBC-Vancouver/)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 
 ## Alberta
 
 ### Calgary
 
-* [Data for Good Calgary](http://www.meetup.com/Data-for-Good-Calgary/): [@DataForGoodYYC](https://twitter.com/DataForGoodYYC)
+* [CivicTechYYC](https://civictechyyc.ca): [@CivicTechYYC](https://twitter.com/CivicTechYYC)
+* Data for Good Calgary: [@DataForGoodYYC](https://twitter.com/DataForGoodYYC), [Meetup](http://www.meetup.com/Data-for-Good-Calgary/)
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 
 ### Edmonton
@@ -32,22 +37,21 @@ Online communities across Canada are working at the national, provincial and loc
 
 ## Ontario
 
-* [Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)
-* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor), [mailing list](http://eepurl.com/FDAkH)
-* [OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton) (inactive)
-* [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
+* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor)
+* ~~[OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)~~ (historical)
+* ~~[OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)~~ (historical)
 
 ### London
 
-* [Civic Tech London](http://civictechlondon.ca/)
-* [Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon) (inactive)
+* [Civic Tech London](http://civictechlondon.ca/): [Slack](https://civictechlondon.herokuapp.com/), [Meetup](https://www.meetup.com/civictechlondon/)
+* ~~[Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)~~ (historical)
 
 ### Ottawa
 
 * [Data for Good Ottawa](http://www.meetup.com/DataforGood-Ottawa/)
 * [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
 * [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott), [Meetup](https://www.meetup.com/Open-Data-Ottawa/), [Book Club](http://opendatabook.club)
-* [Ottawa Civic Tech](http://yowcivictech.ca/): [Meetup](https://www.meetup.com/YOW_CT/)
+* [Ottawa Civic Tech](http://yowcivictech.ca/): [@yowcivictech](https://twitter.com/yowcivictech), [Slack](https://yowct-invite-bot.herokuapp.com/), [Meetup](https://www.meetup.com/YOW_CT/)
 
 ### Toronto
 
@@ -57,6 +61,11 @@ Online communities across Canada are working at the national, provincial and loc
 * [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto)
 * Open Toronto: [Meetup](https://www.meetup.com/opentoronto/), [Book Club](http://opendatabook.club)
 
+### Waterloo Region
+
+* [Open Data Waterloo Region Book Club](https://www.communitech.ca/how-we-help/career-development/peer2peer-groups/)
+* ~~[Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)~~ (historical)
+
 ## Quebec
 
 * [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert) (inactive)
@@ -65,13 +74,15 @@ Online communities across Canada are working at the national, provincial and loc
 ### Montreal
 
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
-* [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
+* [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Slack](https://slack.mtldata.com/), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
 * ~~[Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)~~ (historical)
 
 ## Maritimes
 
 * [Open Data Atlantic](https://www.opendata-atlantic.com): [@open_atlantic](https://twitter.com/open_atlantic)
 * PEI Open Data: [@opendatapei](https://twitter.com/opendatapei), [Book Club](http://peidevs.github.io/OpenDataBookClub/)
+
+*Format: Name (Website): Twitter, Slack, mailing list, Meetup, Book Club*
 
 # Guides
 
