@@ -37,14 +37,14 @@ Online communities across Canada are working at the national, provincial and loc
 
 ## Ontario
 
-* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor) (inactive)
-* ~~[OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)~~ (historical)
-* ~~[OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)~~ (historical)
+* ~~[OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor)~~ (inactive)
+* ~~[OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)~~ (inactive)
+* ~~[OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)~~ (inactive)
 
 ### London
 
 * [Civic Tech London](http://civictechlondon.ca/): [Slack](https://civictechlondon.herokuapp.com/), [Meetup](https://www.meetup.com/civictechlondon/)
-* ~~[Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)~~ (historical)
+* ~~[Open Data London](http://www.opendatalondon.ca/): [@OpenDataLondon](https://twitter.com/OpenDataLondon)~~ (inactive)
 
 ### Ottawa
 
@@ -64,18 +64,18 @@ Online communities across Canada are working at the national, provincial and loc
 ### Waterloo Region
 
 * [Open Data Waterloo Region Book Club](https://www.communitech.ca/how-we-help/career-development/peer2peer-groups/)
-* ~~[Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)~~ (historical)
+* ~~[Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)~~ (inactive)
 
 ## Quebec
 
-* [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert) (inactive)
-* ~~[Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)~~ (historical)
+* [Québec Ouvert](http://www.quebecouvert.org/): [@qcouvert](https://twitter.com/qcouvert)
+* ~~[Gatineau Ouverte](http://gatineauouverte.org/): [@GatineauOuverte](https://twitter.com/GatineauOuverte), [mailing list](https://groups.google.com/forum/#!forum/gatineauouverte)~~ (shut down)
 
 ### Montreal
 
 * [Data for Good Montréal](http://www.meetup.com/DataforGood-Montreal/)
 * [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Slack](https://slack.mtldata.com/), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
-* ~~[Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)~~ (historical)
+* ~~[Montréal Ouvert](http://montrealouvert.net): [mailing list](https://groups.google.com/forum/#!forum/open-data-montreal)~~ (shut down)
 
 ## Maritimes
 
