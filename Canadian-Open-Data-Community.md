@@ -37,7 +37,7 @@ Online communities across Canada are working at the national, provincial and loc
 
 ## Ontario
 
-* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor)
+* [OpenDataWindsorEssex](http://hackf.org/opendatawindsoressex/): [@OpenDataWindsor](https://twitter.com/OpenDataWindsor) (inactive)
 * ~~[OpenHalton](http://www.openhalton.ca/): [@OpenHalton](https://twitter.com/OpenHalton), [mailing list](https://groups.google.com/forum/#!forum/openhalton)~~ (historical)
 * ~~[OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)~~ (historical)
 
