@@ -1,7 +1,6 @@
 Online communities across Canada are working at the national, provincial and local levels to promote open data and open government. Find a local group near you:
 
 * [CivicAccess](http://civicaccess.ca/): [mailing list](http://lists.pwd.ca/mailman/listinfo/civicaccess-discuss)
-* [Code for Canada Vancouver](http://www.meetup.com/Code-for-Canada-Vancouver/)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * [Open Calgary](http://opencalgary.org/): [@OpenCalgary](https://twitter.com/OpenCalgary)
 * [OpenDataSK](http://opendatask.ca/): [@OpenDataSK](https://twitter.com/OpenDataSK)
@@ -10,7 +9,6 @@ Online communities across Canada are working at the national, provincial and loc
 * [OpenHamilton](http://openhamilton.ca/): [@OpenHamilton](https://twitter.com/OpenHamilton), [mailing list](https://groups.google.com/forum/#!forum/openhamilton)
 * [Open Data Institute Toronto](http://toronto.theodi.org/): [@oditoronto](https://twitter.com/oditoronto)
 * DataTO: [mailing list](http://groups.google.com/group/datato)
-* [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott), [Meetup](https://www.meetup.com/Open-Data-Ottawa/)
 * [Open Data Institute Ottawa](http://ottawa.theodi.org/): [@ODI_Ottawa](https://twitter.com/ODI_Ottawa)
 * [Open North](http://www.opennorth.ca/): [@opennorth](https://twitter.com/opennorth)
 * [Open Data Atlantic](https://www.opendata-atlantic.com): [@open_atlantic](https://twitter.com/open_atlantic)
@@ -18,6 +16,11 @@ Online communities across Canada are working at the national, provincial and loc
 ### Meetups and hacknights
 
 * [Open Data Society of B.C.](http://www.opendatabc.ca/): [@OpenDataBC](https://twitter.com/OpenDataBC), [mailing list](https://groups.google.com/forum/#!forum/opendatabc), [Meetup](http://www.meetup.com/OpenDataBC-Vancouver/)
+* [Code for Canada Vancouver](http://www.meetup.com/Code-for-Canada-Vancouver/)
+* Open Toronto: [Meetup](https://www.meetup.com/opentoronto/), [Book Club](http://opendatabook.club)
+* [Open Data Ottawa](http://www.opendataottawa.ca/): [@OpenDataOttawa](https://twitter.com/OpenDataOttawa), [mailing list](https://groups.google.com/forum/#!forum/dataott), [Meetup](https://www.meetup.com/Open-Data-Ottawa/), [Book Club](http://opendatabook.club)
+* [MTLDATA](http://mtldata.com): [@mtldata](https://twitter.com/mtldata), [Meetup](https://www.meetup.com/mtldata/), [Book Club](http://opendatabook.club)
+* PEI Open Data: [@opendatapei](https://twitter.com/opendatapei), [Book Club](http://peidevs.github.io/OpenDataBookClub/)
 * [BetaCity YEG](http://betacity.ca/)
 * [Civic Tech London](http://civictechlondon.ca/)
 * [Civic Tech Toronto](http://civictech.ca/): [@CivicTechTO](https://twitter.com/civictechto), [Slack](http://civictechto-slack-invite.herokuapp.com/), [Meetup](http://www.meetup.com/Civic-Tech-Toronto/)
