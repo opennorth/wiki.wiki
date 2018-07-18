@@ -14,6 +14,7 @@ Online communities across Canada are working at the national, provincial and loc
 
 ### Vancouver
 
+* Data for Good Vancouver: [Meetup](https://www.meetup.com/DataforGood-Vancouver/)
 * OpenDataBC Vancouver: [Meetup](https://www.meetup.com/OpenDataBC-Vancouver/)
 * Vancouver Data: [mailing list](https://groups.google.com/forum/#!forum/vancouver-data)
 * ~~Code for Canada Vancouver: [Meetup](http://www.meetup.com/Code-for-Canada-Vancouver/)~~ (2016)
@@ -63,6 +64,7 @@ Online communities across Canada are working at the national, provincial and loc
 
 ### Waterloo Region
 
+* [CivicTechWR](https://civictechwr.org): [@CivicTechWR](https://twitter.com/civictechwr), [Slack](https://civictechwrslack.herokuapp.com), [Meetup](https://www.meetup.com/CivicTechWR/)
 * [Open Data Waterloo Region Book Club](https://www.communitech.ca/how-we-help/career-development/peer2peer-groups/)
 * ~~[Open Data Waterloo Region](http://www.opendatawr.ca/): [@OpenDataWR](https://twitter.com/OpenDataWR), [mailing list](https://groups.google.com/forum/#!forum/opendatawr)~~ (2017)
 
@@ -80,6 +82,7 @@ Online communities across Canada are working at the national, provincial and loc
 ## Maritimes
 
 * [Open Data Atlantic](https://www.opendata-atlantic.com): [@open_atlantic](https://twitter.com/open_atlantic)
+* [Civic Tech Fredericton](https://www.civictechfredericton.com)
 * PEI Open Data: [@opendatapei](https://twitter.com/opendatapei), [Book Club](http://peidevs.github.io/OpenDataBookClub/)
 
 *Format: Name (Website): Twitter, Slack, mailing list, Meetup, Book Club*
